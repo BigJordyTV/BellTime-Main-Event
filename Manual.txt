@@ -1,0 +1,171 @@
+﻿Bell Time 1.1
+Player’s manual for Windows and JAWS
+
+You are the matchmaker. Choose the wrestlers, set the order of the show, play entrance music and decide who wins or leave it to chance. Run match generates a written result immediately. There are no timed moves or reflex challenges.
+
+For your first match, read sections 1 and 2. For a particular button, use Find and type its name. In the HTML manual, press Insert + F6 to choose a section by heading.
+
+1. Open the game and keep your saves
+
+1. Press Windows + E. Open Downloads and select BellTime-Windows.zip.
+2. Press Shift + F10, choose Extract All and press Enter. Choose a permanent folder such as Documents, Bell Time. Activate Extract.
+3. Open the extracted folder. Select BellTime.html and press Enter. If asked for an app, choose your regular browser. This manual and the game are separate files.
+4. Listen for Bell Time. Press Insert + F6 and look for Show card. If you hear the manual headings, switch to the game with Control + Tab for another browser tab or Alt + Tab for another window.
+
+The game works offline. After each saved change, look for “Saved locally” under Last game message. Close the game tab with Control + W when finished. Reopen the same file in the same browser profile. No sign-in or separate Save Game button is required.
+
+Keep the extracted file in place. Browser storage holds your shows and audio. Copying the HTML file alone does not back them up. Private browsing, clearing browser data, moving the file or switching browsers can make saves unavailable. Version 1.1 has no full backup or restore command. Section 9 explains how to keep a readable copy of results.
+
+2. Play your first match in about a minute
+
+1. In the game, press Insert + F6. Arrow to Book a match and press Enter. The starter event is Opening Night at Nationwide Arena, Columbus.
+2. To try the defaults, leave Singles, John Cena, Sting and Simulate winner selected. With the virtual cursor on, press B from the Book a match heading to reach Book match. Press Enter.
+3. Focus moves to the new match heading. On an empty card, this is match 1 and the main event. Read down to hear the type, arena and “Awaiting bell.”
+4. From the match heading, press Tab once for Play entrances, twice for Stop audio or three times for Run match 1. Listen for the names before pressing Enter. You can run the match without music.
+5. Focus moves to Match 1 result. Press Down Arrow to read the action, winner, finish and duration. If you missed it, press Insert + F6 and select Match 1 result.
+6. Use the Book another match link or return to the Book a match heading. Choose new opponents for the next bout. Each new booking becomes the main event until you change the order.
+
+3. Keyboard reference
+
+Reading and moving around
+
+Use these JAWS quick keys in the browser with the virtual cursor on and Forms Mode off. Insert means your configured JAWS key. On a laptop layout you may use Caps Lock as that key.
+
+Insert + F6 — List headings. Use arrows and Enter to jump to a heading.
+Insert + F7 — List links. Choose a section link and press Enter.
+H or Shift + H — Next or previous heading.
+2 — Next level 2 heading, such as Ring intros.
+3 — Next level 3 heading, including match names and My stables.
+4 — Next level 4 heading, used for completed match results.
+B or Shift + B — Next or previous button.
+C or Shift + C — Next or previous combo box.
+E or Shift + E — Next or previous edit field.
+X or Shift + X — Next or previous checkbox.
+Control + Insert + X — List checkboxes. Choose a wrestler and press Enter to move there, then check the announced state before pressing Space.
+Down Arrow or Up Arrow — Read the next or previous line in browse mode.
+Control + Home — Return to the start of the page in browse mode.
+Control + End — Move near Last game message. Read upward if necessary.
+
+Using controls
+
+Tab or Shift + Tab — Move forward or backward through controls.
+Enter — Follow a link, activate a button or enter Forms Mode on a field.
+Space — Toggle a checkbox or activate a focused button.
+Alt + Down Arrow — Open a standard combo box. Arrow through choices and press Enter to accept. You can also type the start of a name.
+Control + A — Select all text inside an active edit field. Type to replace it.
+Control + C — Copy selected text. Control + V pastes it into another document.
+Numeric keypad Plus — Leave Forms Mode on a desktop keyboard. If you do not have a keypad, Tab to a button or link and check whether quick keys work again.
+Escape — Stop game audio when the browser passes the key to the game. A menu or JAWS may handle Escape first. Stop audio is the reliable alternative.
+Control — Quiet current JAWS speech. Use Stop audio to silence entrance music.
+
+Quick keys belong to JAWS. If pressing B types a letter, you are editing text. Delete the unwanted letter and leave Forms Mode before using navigation keys.
+
+4. Create and switch pay-per-views
+
+Use the New pay-per-view link or the Create a pay-per-view heading. The six links at the top of the game are JAWS instructions, Show card, Book a match, Roster & stables, Ring intros and New pay-per-view.
+
+Event name — Type a recognizable name, such as Columbus Clash. Use distinct names so you can tell shows apart.
+Event date (optional) — Leave blank or use the date segments your browser announces. Move between segments with Left and Right Arrow and adjust values with Up and Down Arrow or number keys.
+Default arena — Keep Nationwide Arena, Columbus, select a suggestion or type any venue. This is the starting location for the show.
+Create pay-per-view — Creates an empty card and moves focus to Active event. Your previous shows remain available.
+Active event — In Show card, select the event you want to manage. Changing the selection switches cards immediately and stops audio. Read down for the venue and the number of completed matches.
+
+There is no separate start-show button. Run each match when you are ready. Version 1.1 has no event rename or delete control. Check the event name before creating it.
+
+5. Book a match
+
+Choose the type first. Changing Match type rebuilds the participant controls. Changing a wrestler resets Finish to Simulate winner, so choose the winner last.
+
+Match type — Choose one of the nine formats below.
+Arena — Select a suggestion or enter your own venue. Check this field for every booking. A change can carry over to your next match until you switch events.
+Side 1, wrestler 1 and other wrestler lists — Choose one person for each slot. Each name includes a promotion. WWE, WCW and independent wrestlers can compete together. A wrestler can appear in several matches but only once per match.
+Fill team 1 from stable and Fill team 2 from stable — Available in Tag team when you have a stable. See section 6.
+Stakes or storyline (optional) — Enter a note such as “Winner earns the next title shot.” This appears on the card and in detailed descriptions. It does not automatically award a championship.
+Finish — Pick Simulate winner for a random winning side or choose the named wrestler or team that should win. You choose the winner here. The match type determines how they win.
+Book match — Adds the match to the active event and moves focus to its heading. No result is generated yet.
+
+Match formats and finishes
+
+Singles — Two wrestlers. The winner scores a pinfall.
+Tag team — Two teams of two. The winning team scores a pinfall.
+Triple threat — Three individual wrestlers. One wins by pinfall.
+Fatal four-way — Four individual wrestlers. One wins by pinfall.
+Submission — Two wrestlers. The winner forces a submission.
+Steel cage — Two wrestlers. The winner escapes the cage.
+Ladder — Two wrestlers. The winner retrieves the prize.
+Last person standing — Two wrestlers. The winner survives the ten count.
+Two out of three falls — Two wrestlers. The winner takes two falls to one.
+
+6. Add wrestlers and build stables
+
+The starting roster contains 16 WWE and 16 WCW entries. The names are a starter selection across eras. To add someone, go to Roster & stables.
+
+Wrestler name — Type a unique name. Capitalization alone will not distinguish two names.
+Promotion — Choose WWE, WCW or Independent.
+Add wrestler — Adds the wrestler to the booking lists, stable checkboxes and intro list. Focus returns to Wrestler name.
+
+Create a stable
+
+1. Go to My stables. Tab to Stable name and enter a name, for example The Columbus Crew.
+2. Under Pick at least two members, use Tab or the JAWS checkbox shortcuts. Press Space on each desired name and listen for “checked.” Press Space again to undo a selection.
+3. Choose at least two different people. For example, select John Cena and Kurt Angle. You can mix promotions and include more than two members.
+4. Activate Create stable. Check My stables for the name and members. The checkboxes clear after creation.
+5. To use the group, go to Book a match, choose Tag team, then choose the stable in Fill team 1 from stable. The game fills the first two members in roster order, regardless of the order you checked them. Verify the two wrestler lists and change either member manually if needed.
+6. Choose the other team, for example Sting and Goldberg. Check Finish and activate Book match.
+
+Disband followed by the stable name — Opens a confirmation. Cancel leaves the stable intact. Confirm removes the group while keeping its wrestlers and previously booked matches. To change membership, disband and recreate the stable. Adding wrestlers or changing stables rebuilds booking fields, so finish roster work before setting up a match.
+
+7. Assign entrance music or recorded ring announcements
+
+Bring your own local audio files. A song or a recording of yourself introducing a wrestler will work if your browser supports the format. Try MP3 or WAV. Each wrestler has one audio slot. For music and speech together, use a single file containing both.
+
+1. Go to Ring intros. In Wrestler, choose the person. Read the assigned filename or “No audio assigned.”
+2. In Intro length in seconds, 1 to 44, press Control + A and type a whole number. Try 10 for a short test. The initial setting is 44.
+3. Activate Add music or audio file. In the Windows file dialog, choose a file and press Enter. Wait for the saved message. Adding another file replaces that wrestler’s previous audio.
+4. Activate Preview intro to hear the saved clip. Playback begins at the start of the file and stops at the saved limit or the end of the recording, whichever comes first.
+5. To change only the time, enter the new value and activate Save intro length before previewing again.
+6. Activate Stop audio or press Escape to stop. Remove audio deletes the selected wrestler’s assignment immediately. It leaves your original file on disk.
+
+Playing entrances at a show
+
+From a match heading, Tab to Play entrances and press Enter. Assigned clips play one at a time in side and wrestler order. Wrestlers without audio are skipped. Four full 44-second clips can take 2 minutes and 56 seconds. Wait for “Entrances complete” or use Stop audio. Run match stops any remaining music and produces the result. Entrances never start a match automatically.
+
+8. Manage the card and run the show
+
+Show card lists the active event, completion count, description controls and matches. Each match has a heading with its number and competitors. The last match is always labeled Main event. You can run matches in any order.
+
+Play entrances — Starts that match’s saved clips from the beginning.
+Stop audio — Stops the current clip and cancels the remaining entrances.
+Run match followed by its number — Generates and saves the outcome immediately. The button disappears after completion. Read down from the result heading. The listed minutes are simulated, so there is no need to wait for the clock.
+Move earlier — Swaps this match with the one immediately above it. Focus follows the moved match. Repeat to move it farther up. The first match has no Move earlier button.
+Remove match — Asks for confirmation. Confirming deletes the booking and any result. Cancel preserves it. Focus returns to Active event after removal.
+Book another match — Jumps to the booking form.
+
+Example: You booked the title match first and a tag match second. To make the title match the main event, go to the tag match and activate Move earlier once. The tag match becomes the opener.
+
+There is no edit or replay-result button. To correct a booking, note its details, remove it, book a replacement and move it back into position. To preserve an old result, leave it on the card and book a rematch separately.
+
+9. Create and copy descriptions
+
+Create short description — Lists the show, date if supplied, arena, pairings, match types and winning sentences for completed matches. Use it for a quick lineup or results recap.
+Create detailed description — Adds each match venue, any stakes or story notes, and full generated results. Unplayed matches say the outcome is still open, even if you selected a winner.
+Show description — A read-only text box. Focus moves here after either button. Read with the arrow keys. The text covers the entire active event.
+
+To save a recap, enter Forms Mode in Show description if needed. Press Control + A, then Control + C. Open Notepad, press Control + V, check the text and press Control + Shift + S to save a named copy. Generate the description again after a match or card change. The game clears the displayed text when it rebuilds the card.
+
+10. Troubleshooting and recovering your place
+
+JAWS missed a message — Press Insert + F6 and choose Last game message. Read down. For a past result, choose the numbered match result heading instead.
+Too many checkboxes — Leave Forms Mode and press H to move to the next heading, or Insert + F6 to jump directly to Ring intros. From a member checkbox in browse mode, B can jump to Create stable.
+Book match did nothing — Check for a blank arena or a duplicated wrestler. Listen for the browser’s validation message and check Last game message.
+The wrong side won — Changing participants resets Finish. Choose your winner after all roster selections. Existing results remain fixed.
+No music plays — Check the selected wrestler and filename, use Preview intro, and verify the browser tab and Windows sound are unmuted. Try another MP3 or WAV. If storage is unavailable, try a regular Edge window. A different browser has separate saves.
+The show looks empty — Check Active event, then verify the browser profile and the original file location. Avoid clearing browser data while troubleshooting.
+Local save unavailable — Keep the tab open and copy a detailed recap before closing. Changes may last only for this session.
+
+11. About this manual
+
+This guide follows the controls in BellTime.html from BellTime-Windows.zip, version 1.1. The browser keyboard workflow was tested in Chromium. JAWS itself was not available for a Windows speech test. Exact announcements depend on your JAWS settings and browser.
+
+JAWS keyboard reference: Freedom Scientific, JAWS Quick Start Guide, Navigation Quick Keys and Forms Mode.
+https://www.freedomscientific.com/Content/Documents/Manuals/JAWS/JAWS-Quick-Start-Guide.pdf
