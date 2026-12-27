@@ -1,12 +1,18 @@
-# BellTime Main Event 1.7
+# BellTime Main Event 1.8
 
 An original offline wrestling-booking and interactive match game designed for keyboard and screen-reader access.
 
-- Open `index.html` locally in a modern browser; the title identifies version 1.7.
+- Open `index.html` locally in a modern browser; the title identifies version 1.8.
 - To download, use the file's Download raw file control on GitHub. If upgrading a local copy, keep the same file location and browser profile to preserve game storage.
 - See `Manual.txt` for the keyboard, booking, match, and audio controls.
 
-## 1.7 updates
+## 1.8 updates
+
+- Try for pin from the opening bell in pinfall matches, with randomized one-count/two-count kick-outs and three-count wins.
+- Randomly booked matches can trigger pin attempts before move 14, have a guaranteed attempt at move 14 if still underway, and continue afterward if the wrestler kicks out.
+- All pin counts include audio and live text. Booked winners and non-pin match stipulations are preserved, and best-of-three-falls requires two falls.
+
+## 1.7 accessibility updates
 
 - Consistent Segoe UI/Arial typography and control sizes, responsive layout, clearer focus indicators and concise control labels.
 - Match dialog focus management, keyboard navigation, text updates and simplified card descriptions.

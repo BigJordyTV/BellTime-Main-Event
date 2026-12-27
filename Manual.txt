@@ -1,4 +1,4 @@
-BellTime Main Event 1.7
+BellTime Main Event 1.8
 Player guide for Windows, JAWS and NVDA
 December 26, 2026
 
@@ -6,7 +6,7 @@ December 26, 2026
 
 Download index.html from the BellTime Main Event GitHub repository. Save it to
 a permanent folder, such as Documents\BellTime. Open it with your usual web
-browser. The title should say BellTime Main Event 1.7.
+browser. The title should say BellTime Main Event 1.8.
 
 If you already use a local copy, replace that copy with this updated index.html
 using the same file name and location. Keep a backup of the previous HTML.
@@ -23,7 +23,7 @@ Enter / Space: activate the focused button; Space toggles a checkbox.
 Arrow keys: move through a select list or adjust a focused volume slider.
 Alt+Down Arrow: open a standard select list in Windows.
 Escape: stop entrance playback when outside the match dialog; abandon an
-unfinished match inside the dialog. The browser or screen reader may handle
+unfinished match inside the dialog between pin counts. The browser or screen reader may handle
 Escape first. The Stop audio and Abandon match buttons are alternatives.
 
 JAWS and NVDA in browse mode:
@@ -60,12 +60,25 @@ it. Listen for the match call: points, simulated time and the suggested
 opening. A matching opening earns three points; a different move earns one;
 repeating the last move earns zero. No timed input is required. There are
 25 move choices, including Dropkick, Body slam, Suplex, and Powerbomb.
-After 25 moves, Keep going and Finish match appear. Keep going returns to
-the move choices for another turn. Finish match records the result.
-Most moves produce a mat impact sound when effects are not muted.
-The basic match duration is 11 to 21 simulated minutes, with additional
-minutes for extra turns. Earn 42 points to win unless you booked a winner.
-A championship match includes the referee's three-count sound and text.
+Try for pin is available from the start of pinfall matches, before the
+list of 25 moves. Activate it
+with Enter or Space. The referee starts counting aloud and in text. A
+kick-out at one or two resumes the match; at three, the wrestler wins the
+fall. In a randomly booked match, either side can attempt a pin after any
+move. If the match is still underway at move 14, an automatic pin attempt
+is guaranteed, but a three-count is not guaranteed. Later attempts are
+more likely to succeed. A booked winner cannot lose the match. In two out
+of three falls, the first pinfall is not necessarily the end of the match.
+
+After 25 moves, Keep going and Finish match appear if the bout has not
+already ended. Keep going returns to the move choices for another turn.
+Finish match resolves the match (in best-of-three-falls, two falls are
+required). The other win conditions, such as submission or ladder, do not
+use the pin button. Most moves produce a mat impact sound when effects are
+not muted. The basic scheduled duration is 11 to 21 simulated minutes;
+early pinfalls shorten that time and extra moves lengthen it. In randomly
+booked matches, points improve the chance of a successful pin. All pin
+attempts include the referee count, not just championship matches.
 After finishing, focus moves to the result heading. Abandon match returns
 focus to the booked match without recording a result.
 
@@ -86,7 +99,7 @@ remain in the Active event list.
 
 Match types: Singles, Tag team, Triple threat, Fatal four-way, Submission,
 Steel cage, Ladder, Last person standing, Two out of three falls.
-Championship match enables the count. Pick the winner after changing the
+Championship match marks the bout as a title match. Pick the winner after changing the
 participants because the winner selection resets when participants change.
 The supplied storylines are fictional and the list includes 165 venues.
 
@@ -142,7 +155,7 @@ If you cannot find a match: open the Active event combo box and check that
 the correct event is selected.
 If local saving is unavailable: keep the tab open and copy a detailed
 recap before closing. The new version does not offer full save export.
-If the game title still says 1.6 or earlier, you opened the old file.
+If the game title still says 1.7 or earlier, you opened the old file.
 
 8. Accessibility notes
 
